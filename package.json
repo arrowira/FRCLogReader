@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "wpilog-parser": "^4.3.0"
+  }
+}
